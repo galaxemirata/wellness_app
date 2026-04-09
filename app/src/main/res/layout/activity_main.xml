@@ -38,6 +38,13 @@
             android:id="@+id/image"
             android:scaleType="centerCrop"/>
 
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -66,13 +73,24 @@
             android:layout_margin="20dp"/>
 
 
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00BCD4"
+            android:text="Daily Motivation"
+            android:id="@+id/motivation"
+            android:fontFamily="sans-serif-condensed"
+            android:layout_margin="20dp"/>
+
+
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="#00BCD4"
             android:layout_margin="20dp"
             android:id="@+id/hydration"
-            android:text="Hydration Exercise"
+            android:text="Hydration Alert"
             android:fontFamily="sans-serif-condensed"/>
 
         <Button
@@ -89,8 +107,18 @@
             android:layout_height="wrap_content"
             android:backgroundTint="#00BCD4"
             android:layout_margin="20dp"
-            android:id="@+id/motivation"
-            android:text="Daily Motivation"
+            android:id="@+id/goals"
+            android:text="Weekly Goals"
+
+            android:fontFamily="sans-serif-condensed"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00BCD4"
+            android:layout_margin="20dp"
+            android:id="@+id/progress"
+            android:text="Check Progress"
             android:fontFamily="sans-serif-condensed"/>
 
 

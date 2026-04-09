@@ -27,6 +27,48 @@
         android:layout_margin="20dp"
         android:scaleType="centerCrop"/>
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="These are some of the reccommended Recipes for your Health:"
+        android:textColor="#00BCD4"
+        android:fontFamily="sans-serif-condensed"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Vegetables- cabbages, Lettuce, SukumaWiki, and Stinging Netttle."
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Fruits- Oranges, Bananas, Apples (Both Green and Red), WaterMelons, Avocadoes,Grapes, Pineapples and Strawberries."
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. proteins (Body Building)- Eggs, Beef, Chicken, Bacon, Milk and  Mutton."
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Carbohydrates (Energy Giving)- Cassava, Maize, Groudnuts."
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. Roughage(Fibre)- Bananas"
+        android:layout_marginBottom="20dp"/>
+
+
+
+
+
+
 
 
 

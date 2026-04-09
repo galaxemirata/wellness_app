@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".StartExercise">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Exercise"
+        android:textSize="30sp"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:textColor="#00BCD4"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/image3"
+        android:scaleType="centerCrop"
+        android:layout_margin="30dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIf you want to keep fit Physically, below is a well organized plan for your daily exercise:"
+        android:layout_marginBottom="20dp"
+        android:textColor="#00BCD4"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Warm ups\n-Jog for 1 minute\n-Breathe in and out for 4 sec each, 3 times.\n\n2. 3 sets of Pushups, each 15, each set followed by 60 sec break.\n\n3. -Jog for 30 sec.\n\n4. Stand straight then bend foward and touch your toes without folding your legs, 10 times.\n\n5. Bend towards your right and towards your left while touching your ankles, still without bending your legs.\n\n6.Rest for one whole day without any exercise."
+        android:layout_marginBottom="20dp"/>
+
+
+
+
+
+
+
+</LinearLayout>

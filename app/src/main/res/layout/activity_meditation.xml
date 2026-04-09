@@ -27,5 +27,17 @@
         android:scaleType="centerCrop"
         android:layout_margin="30dp"/>
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Some  of the benefits of Meditation in Promoting Good Health are:"
+        android:textColor="#00BCD4"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1). It enhances calmness of mind -Therefore reducing stress.\n\n2). It gives you clarity of mind -Therefore enhancing appropriate decision making.\n\n3). It helps you reflect on your day -Your achievements\nThis enables you to have a reason to appreciate yourself and also others."/>
+
+
 
   </LinearLayout>

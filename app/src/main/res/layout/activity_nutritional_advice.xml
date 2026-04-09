@@ -22,10 +22,42 @@
 
     <ImageView
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:src="@drawable/image6"
+        android:layout_height="209dp"
+        android:layout_margin="50dp"
         android:scaleType="centerCrop"
-        android:layout_margin="50dp"/>
+        android:src="@drawable/counsel" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#00BCD4"
+        android:text="Below is a structured Nutritional Advice, based on a keen research:"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="a). Take at least 8 glasses of water everyday -This ensures that you are well dehydrated.\n\nDehydration is very important, since it keeps you from suffering from various illnesses such as: Frequent Headaches and Constipation."
+        android:layout_marginBottom="20dp"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="b). Avoid too much Junk Foods, such as:\n-Cakes\n-Sweets\n\nThis is Because they contain a lot of sugar which is harmful to your teeth."
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="c). Avoid excessive fats -Exxessive fats are found in foods such as:\n-Chips\n-Food Cooked at Home\n\nThese excess fats are vey harmful to your health since they cause illnesses such as heart attack and Kidney Failure."
+        android:layout_marginBottom="20dp"/>
+
+
+
+
+
+
+
 
 
 

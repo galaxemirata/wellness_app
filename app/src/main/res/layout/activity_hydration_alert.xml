@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HydrationAlert">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hydration Alert"
+        android:textColor="#00BCD4"
+        android:textAlignment="center"
+        android:textSize="30sp"
+        android:layout_marginTop="30dp"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="224dp"
+        android:layout_margin="30dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/water" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="a). Take at least 8 glasses of water everyday -This ensures that you are well dehydrated.\n\nDehydration is very important, since it keeps you from suffering from various illnesses such as: Frequent Headaches and Constipation.\n\nb). Dehydration is also essential for smooth skin, since it moisturises your skin, hence making you look Healthier.\n\nAccording to a global research don on 4th February 1978 by The Good Doctor Medical Fraternity, The solution for 88% of Human illnesses is pure Dehydration.\n\nTherefore, everyday when you wake up, make sure you properly dehydrate with the reccommended amount of water."
+        android:layout_marginBottom="20dp"/>
+
+
+
+
+
+</LinearLayout>
